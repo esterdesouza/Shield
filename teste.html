@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#">Contact</a>
+                </li>
+                <li>
+                    <a href="#">About Us</a>
+                    <ul>
+                        <li>
+                            <a href="#">Team</a>
+                        </li>
+                        <li>
+                            <a href="#">History</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Join Us</a>
+                </li>
+                <li>
+                    <a href="#">Login</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <h1>Aserehe</h1>
+    <p>ester linda bla bla bla Lorem ipsum dolor sit, amet consectetur adipisicing elit. In voluptatum est rem
+        doloremque, adipisci architecto?
+        Id ea eos repellendus voluptates aliquid provident? Adipisci dicta totam quas nulla neque impedit voluptate?</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus tempora laboriosam nihil velit molestiae
+        dolores? Architecto autem porro molestiae reprehenderit corrupti! Ipsam quas porro suscipit magnam qui
+        reiciendis eum blanditiis.</p>
+
+    <p id="btn-modal">Abrir modal</p>
+
+    <div id="modal">
+
+        <div>
+            <h2>Janela Modal</h2>
+            <p>Conteúdo Modal</p>
+        </div>
+
+    </div>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-align: none;
+            color: palevioletred;
+        }
+
+        nav ul {
+            display: flex;
+            padding: 2vw;
+        }
+
+        nav ul li ul {
+            display: none;
+
+        }
+
+        nav ul li:hover ul {
+            display: block;
+            position: absolute;
+            background-color: pink;
+            border-radius: 10px;
+            padding: 10px;
+
+        }
+
+        nav ul li a:hover {
+            transition: 1s;
+        }
+
+        div#modal {
+            position: absolute;
+            width: 100vw;
+            height: 100vh;
+            background: #0000004d;
+            top: 0;
+            display: none;
+        }
+
+        div#modal div {
+            background-color: white;
+            margin: 25vh 25vw;
+        }
+    </style>
+
+    <script>
+        let btnModal = document.getElementById
+            ("btn-modal");
+        let modal = document.getElementById("modal")
+
+        btnModal.addEventListener("click", function () {
+            console.log("Foi");
+            modal.style.display = "block";
+        });
+        modal.addEventListener("click", function () {
+            modal.style.display = "none";
+        })
+
+
+    </script>
+
+</body>
+
+</html>
